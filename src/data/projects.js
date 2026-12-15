@@ -8,7 +8,7 @@ export const projects = [
     period: "2026–Present",
     status: "In progress",
     description:
-      "Developing a modern church website and supporting backend platform, including Flask services, SQLAlchemy models, REST API endpoints, validation, and migrations.",
+      "A modern church website and supporting backend platform, currently in development.",
     technologies: [
       "Python",
       "Flask",
@@ -19,9 +19,20 @@ export const projects = [
       "Git",
       "GitHub",
     ],
-    image: "", // Later: e.g. "/images/kapchereren-church.webp"
-    liveUrl: "", // Add when there’s a public demo
-    repoUrl: "", // Add when there’s a public repository
+    image: "",
+    liveUrl: "",
+    repoUrl: "",
+    caseStudy: {
+      overview:
+        "Building a church website alongside a modular backend platform.",
+      contributions: [
+        "Building backend services with Python and Flask.",
+        "Designing SQLAlchemy database models and relationships.",
+        "Developing and testing REST API endpoints.",
+        "Implementing validation and database migrations.",
+        "Using Git and GitHub for feature-based development.",
+      ],
+    },
   },
   {
     id: "shekinah-institute",
@@ -30,10 +41,20 @@ export const projects = [
     period: "Aug–Sep 2026",
     status: "",
     description:
-      "Developing a responsive website and digital platform focused on presenting programmes and courses, improving the user experience, and supporting student engagement and communication. Exploring WhatsApp integration and future digital services.",
+      "A responsive website and digital platform focused on presenting programmes and courses and supporting student engagement.",
     technologies: ["React", "JavaScript", "HTML", "CSS", "Git", "Figma"],
     image: "",
     liveUrl: "",
     repoUrl: "",
+    caseStudy: {
+      overview:
+        "Developing a responsive website and digital platform for the institute.",
+      contributions: [
+        "Translating organizational requirements into practical digital features.",
+        "Working on programme and course presentation and the user experience.",
+        "Designing functionality to support student engagement and communication.",
+        "Exploring WhatsApp integration and future digital services.",
+      ],
+    },
   },
 ];

@@ -1,4 +1,6 @@
 export default function ProjectCard({ project }) {
+  const caseStudy = project.caseStudy;
+
   return (
     <article className="project-card">
       {project.image ? (
@@ -35,19 +37,54 @@ export default function ProjectCard({ project }) {
           ))}
         </ul>
 
-        {(project.liveUrl || project.repoUrl) && (
-          <div className="project-card__links">
-            {project.liveUrl && (
-              <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                Live site
-              </a>
-            )}
-            {project.repoUrl && (
-              <a href={project.repoUrl} target="_blank" rel="noreferrer">
-                Source code
-              </a>
-            )}
-          </div>
+        {caseStudy && (
+          <details className="project-card__details">
+            <summary>
+              <span>View project details</span>
+              <span className="project-card__details-icon" aria-hidden="true">
+                +
+              </span>
+            </summary>
+
+            <div className="project-card__detail-content">
+              <h4>Overview</h4>
+              <p>{caseStudy.overview}</p>
+
+              {caseStudy.contributions?.length > 0 && (
+                <>
+                  <h4>My contributions</h4>
+                  <ul>
+                    {caseStudy.contributions.map((contribution) => (
+                      <li key={contribution}>{contribution}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
+
+              {(project.liveUrl || project.repoUrl) && (
+                <div className="project-card__links">
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Live site
+                    </a>
+                  )}
+                  {project.repoUrl && (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Source code
+                    </a>
+                  )}
+                </div>
+              )}
+            </div>
+          </details>
         )}
       </div>
     </article>
