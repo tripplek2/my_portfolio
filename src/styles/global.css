@@ -751,3 +751,133 @@ section {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Project category filters */
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.6rem 0 0.75rem;
+}
+
+.project-filter {
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease,
+    color 160ms ease, transform 160ms ease;
+}
+
+.project-filter:hover {
+  border-color: var(--green);
+  color: var(--green);
+  transform: translateY(-1px);
+}
+
+.project-filter.is-active {
+  border-color: var(--green-dark);
+  background: var(--green-dark);
+  color: #fff;
+}
+
+.project-filter:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-results {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.projects-empty {
+  padding: 1rem;
+  border: 1px dashed var(--line);
+  border-radius: 0.6rem;
+  color: var(--muted);
+}
+
+/* Expandable project case study */
+.project-card__details {
+  margin-top: 1.15rem;
+  border-top: 1px solid var(--line);
+}
+
+.project-card__details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 0 0.2rem;
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.project-card__details summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-card__details summary::marker {
+  content: "";
+}
+
+.project-card__details-icon {
+  display: grid;
+  width: 1.6rem;
+  height: 1.6rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.project-card__details[open] .project-card__details-icon {
+  transform: rotate(45deg);
+  background: var(--green-pale);
+}
+
+.project-card__detail-content {
+  padding: 0.7rem 0 0.25rem;
+}
+
+.project-card__detail-content h4 {
+  margin: 1rem 0 0.35rem;
+  color: var(--green);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-card__detail-content p,
+.project-card__detail-content li {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.project-card__detail-content p {
+  margin-bottom: 0.7rem;
+}
+
+.project-card__detail-content ul {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.project-card__detail-content li::marker {
+  color: var(--green);
+}
