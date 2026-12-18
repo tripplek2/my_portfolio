@@ -881,3 +881,224 @@ section {
 .project-card__detail-content li::marker {
   color: var(--green);
 }
+
+/* About section */
+.about-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.about-heading-row .section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+}
+
+.about-index {
+  display: grid;
+  width: 1.65rem;
+  height: 1.65rem;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--green);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0;
+}
+
+.about-heading-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.about-heading-note span {
+  padding-inline: 0.25rem;
+  color: var(--green);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  align-items: center;
+  gap: clamp(2.5rem, 7vw, 6rem);
+  margin-top: 0;
+}
+
+.about-copy h2 {
+  max-width: 14ch;
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.5rem, 5.2vw, 4.6rem);
+  font-weight: 620;
+  letter-spacing: -0.07em;
+  line-height: 1.02;
+}
+
+.about-copy h2 span {
+  color: var(--green);
+}
+
+.about-copy p {
+  max-width: 620px;
+  margin-bottom: 1rem;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+
+.about-copy p.about-lead {
+  color: var(--ink);
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.about-profile-card {
+  overflow: hidden;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 16px 44px rgba(25, 39, 31, 0.07);
+}
+
+.about-profile-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+}
+
+.about-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: inherit;
+  letter-spacing: 0;
+}
+
+.about-location i {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.about-profile-visual {
+  position: relative;
+  display: grid;
+  min-height: 180px;
+  overflow: hidden;
+  place-items: center;
+  margin: 1rem 0 0.6rem;
+  border: 1px solid rgba(40, 91, 67, 0.1);
+  border-radius: 0.6rem;
+  background:
+    radial-gradient(circle at center, rgba(199, 223, 134, 0.46), transparent 42%),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 23px,
+      rgba(40, 91, 67, 0.06) 24px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 23px,
+      rgba(40, 91, 67, 0.06) 24px
+    ),
+    var(--green-pale);
+}
+
+.about-orbit {
+  position: absolute;
+  aspect-ratio: 1;
+  border: 1px solid rgba(40, 91, 67, 0.22);
+  border-radius: 50%;
+}
+
+.about-orbit--outer {
+  width: 145px;
+}
+
+.about-orbit--inner {
+  width: 105px;
+  border-color: rgba(40, 91, 67, 0.16);
+}
+
+.about-monogram {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 1px solid rgba(40, 91, 67, 0.24);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--green-dark);
+  font-size: 1.1rem;
+  font-weight: 750;
+  letter-spacing: -0.07em;
+}
+
+.about-visual-caption {
+  position: absolute;
+  bottom: 0.8rem;
+  left: 0.9rem;
+  color: var(--green);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+}
+
+.about-fact {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 0 0.65rem;
+  border-top: 1px solid var(--line);
+}
+
+.about-fact > span {
+  color: var(--green);
+  font-size: 0.62rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+.about-fact strong {
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.about-fact small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 800px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-copy h2 {
+    max-width: 16ch;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-heading-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .about-copy h2 {
+    font-size: clamp(2.4rem, 11vw, 3.5rem);
+  }
+}
